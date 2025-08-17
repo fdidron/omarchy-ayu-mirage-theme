@@ -10,7 +10,7 @@ This is the mirage variant of [Ayu](https://github.com/dempfi/ayu) for [Omarchy]
 To install this theme run the following command:
 
 ```bash
-omarchy-theme-install https://github.com/fdidron/omarchy-ayu-mirage
+omarchy-theme-install https://github.com/fdidron/omarchy-ayu-mirage-theme
 ```
 
 in your terminal.
