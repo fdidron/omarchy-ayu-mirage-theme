@@ -14,3 +14,5 @@ omarchy-theme-install https://github.com/fdidron/omarchy-ayu-mirage-theme
 ```
 
 in your terminal.
+
+Light version of this theme is available [here](https://github.com/fdidron/omarchy-ayu-light-theme).
